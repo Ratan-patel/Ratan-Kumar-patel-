@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ratan-patel.github.io/Ratan-Kumar-patel-/sitemap.xml
