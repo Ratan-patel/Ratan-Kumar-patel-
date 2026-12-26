@@ -6,12 +6,13 @@ Founder &amp; Principal Cybersecurity Architect at [**Swastik Equator · New Del
 
 Flagship open-source projects:
 
-- **[Ratan AI v2.2.0 Workbench](https://ratan-patel.github.io/ratan-ai.html)** — Browser &amp; Android AI security workbench (Built-In Gemini auto-failover + OWASP ASI03 secret redaction)
-- **[Operation Vajra v2.10.0 (source) / v2.9.1 (release)](https://ratan-patel.github.io/vajra.html)** — Zero-dependency Termux/Linux/Android AI ethical hacking &amp; Dark Web OSINT agent (48 tools, APK + ISO)
-- **[RatanSec Super Agent v2.5.2 (source) / v2.5.1 (release)](https://ratan-patel.github.io/ratansec-superagent.html)** — 139-tool RoE-enforced Kali AI agent + HTML/SARIF exports + Android APK &amp; ISO
-- **[RATAN Terminal Agent v2.7.0 (source) / v2.6.1 (release)](https://github.com/Ratan-patel/Ratan-patel.github.io/releases/tag/ratan-agent-v2.6.1)** — Multi-provider terminal AI agent with Built-In Free AI APK &amp; ISO
+- **[Ratan AI v2.3 Workbench](https://ratan-patel.github.io/ratan-ai.html)** — Browser &amp; Android AI security workbench (Gemini 4 Hydrogen failover, MCP 2026-07-28, PQC ML-KEM &amp; OWASP ASI03 secret redaction)
+- **[Operation Vajra v2.10.0](https://ratan-patel.github.io/vajra.html)** — Zero-dependency Termux/Linux/Android AI ethical hacking &amp; Dark Web OSINT agent (PQC, MCP 2026-07-28, SSRF/CSV hardened, zero warnings)
+- **[RatanSec Super Agent v2.6.0](https://ratan-patel.github.io/ratansec-superagent.html)** — 139-tool RoE-enforced Kali AI agent (MCP 2026, FIPS 203/204, CycloneDX 1.6 CBOM, IPv6-mapped SSRF guard &amp; Built-In AI APK)
+- **[RATAN Terminal Agent v2.7.0](https://github.com/Ratan-patel/Ratan-patel.github.io/releases/tag/ratan-agent-v2.6.1)** — CLI AI agent (`/pqc`, `/mcp-audit`, `/audit-secrets`, `/undo`, expanded token patterns, Dec 2026 failover)
+- **[Ratan OS v1.6.0](https://ratan-patel.github.io/ratansec-os.html)** &amp; **[vmctl v2.6.0 (`ratan-os-vm`)](https://github.com/Ratan-patel/ratan-os-vm)** — Debian Trixie Live Security OS (`ratan-audit --cbom --sarif`) + QEMU/noVNC `harden-check` score &amp; HTTPS download guards
+- **[Agent Starter v2.7.0](https://github.com/Ratan-patel/agent-starter)** — Cloudflare Workers AI Agent (hardened SSRF, MCP 2026-07-28, PQC, OWASP ASI01–ASI10 &amp; SARIF 2.1.0)
 - **[RatanSec Security Lab v2.1.0](https://ratan-patel.github.io/lab/)** &amp; **[All-In-One Suite ISO v2.8.0](https://ratan-patel.github.io/downloads.html)** — Offline WebCrypto Lab APK &amp; mountable suite ISO
-- **[Ratan OS v1.6.0 (source) / v1.4.1 (release) / Live 7.3](https://ratan-patel.github.io/ratansec-os.html)** — Debian Live Security OS (`ratan-audit --sarif` + `ratan-ai`)
 
 Run static verification locally:
 ```bash
