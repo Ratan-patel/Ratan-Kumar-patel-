@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; form-action mailto:; base-uri 'none';">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Ratan Kumar Patel | Ethical Hacker, AI Red Team Lead &amp; Dark Web Researcher</title>
 <meta name="description" content="Ratan Kumar Patel — CEH v12 Ethical Hacker, AI Red Team Lead at Swastik Equator, Dark Web Analyst &amp; Researcher (Tor OSINT), 500+ trained, creator of RatanSec OS, Super Agent &amp; Operation Vajra.">
 <meta name="keywords" content="Ratan Kumar Patel, Ratan Patel, Ethical Hacker, Dark Web Analyst, AI Red Team Lead, Swastik Equator, CEH v12, RatanSec OS">
@@ -17,6 +19,7 @@
 <meta name="twitter:title" content="Ratan Kumar Patel | Ethical Hacker, Founder @ Swastik Equator &amp; Dark Web Researcher">
 <meta name="twitter:description" content="CEH v12 · MS Cybersecurity (WGU) · Swastik Equator · RatanSec Academy · 500+ trained.">
 <meta name="twitter:image" content="https://ratan-patel.github.io/assets/og-cover.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D2137'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-size='24' font-weight='800' fill='%23E5B23A'%3ERKP%3C/text%3E%3C/svg%3E">
 <link rel="canonical" href="https://ratan-patel.github.io/Ratan-Kumar-patel-/">
 <link rel="alternate" type="text/plain" title="LLMs Context" href="https://ratan-patel.github.io/llms.txt">
 <link rel="me" href="https://ratan-patel.github.io/">
@@ -27,7 +30,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
-  "dateModified": "2026-12-26T00:00:00+00:00",
+  "dateModified": "2026-12-28T00:00:00+00:00",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://ratan-patel.github.io/#person",
@@ -71,46 +74,53 @@
   }
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="style.css">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous" referrerpolicy="no-referrer">
+<script src="app.js" defer></script>
 </head>
 <body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 
 <!-- NAVBAR -->
-<nav class="navbar" id="navbar">
-  <div class="nav-container">
-    <div class="nav-logo">RKP<span class="dot">.</span></div>
-    <ul class="nav-links">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="https://swastik-equator.vercel.app/" target="_blank" rel="noopener noreferrer">Swastik Equator ↗</a></li>
-      <li><a href="https://ratan-patel.github.io/academy.html" target="_blank" rel="noopener noreferrer">Academy</a></li>
-      <li><a href="https://ratan-patel.github.io/downloads.html" target="_blank" rel="noopener noreferrer">Downloads ⤓</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#certificates">Certificates</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
-  </div>
-</nav>
+<header>
+  <nav class="navbar" id="navbar" aria-label="Primary navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">RKP<span class="dot">.</span></a>
+      <ul class="nav-links" id="primary-nav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="https://swastik-equator.vercel.app/" target="_blank" rel="noopener noreferrer">Swastik Equator ↗</a></li>
+        <li><a href="https://ratan-patel.github.io/academy.html" target="_blank" rel="noopener noreferrer">Academy</a></li>
+        <li><a href="https://ratan-patel.github.io/downloads.html" target="_blank" rel="noopener noreferrer">Downloads ⤓</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">&#9776;</button>
+    </div>
+  </nav>
+</header>
 
+<main id="main-content" tabindex="-1">
 <!-- HERO -->
 <section class="hero" id="home">
-  <div class="hero-bg"></div>
+  <div class="hero-bg" aria-hidden="true"></div>
   <div class="hero-content">
     <div class="hero-text">
-      <p class="hero-tag"><i class="fa fa-shield-halved"></i> Cyber Security Expert</p>
+      <p class="hero-tag"><i class="fa fa-shield-halved" aria-hidden="true"></i> Cyber Security Expert</p>
       <h1>Ratan Kumar<br><span class="gold">Patel</span></h1>
       <p class="hero-subtitle">Cyber Security Trainer &amp; Ethical Hacking Expert<br>Founder @ Swastik Equator · <strong>10+ Years</strong> in Security (6+ Front-Line)</p>
       <div class="hero-stats">
         <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Students Trained</span></div>
-        <div class="stat-div"></div>
+        <div class="stat-div" aria-hidden="true"></div>
         <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Years Experience</span></div>
-        <div class="stat-div"></div>
+        <div class="stat-div" aria-hidden="true"></div>
         <div class="stat"><span class="stat-num">CEH</span><span class="stat-label">Certified</span></div>
       </div>
       <div class="hero-btns">
@@ -120,7 +130,7 @@
       </div>
     </div>
   </div>
-  <div class="scroll-down"><i class="fa fa-chevron-down"></i></div>
+  <a href="#about" class="scroll-down" aria-label="Scroll to About section"><i class="fa fa-chevron-down" aria-hidden="true"></i></a>
 </section>
 
 <!-- ABOUT -->
@@ -132,35 +142,39 @@
     </div>
     <div class="about-grid">
       <div class="about-card">
-        <i class="fa fa-user-shield about-icon"></i>
+        <i class="fa fa-user-shield about-icon" aria-hidden="true"></i>
         <h3>Professional Profile</h3>
         <p>Founder of <a href="https://swastik-equator.vercel.app/" target="_blank" rel="noopener noreferrer">Swastik Equator</a> &amp; <a href="https://ratan-patel.github.io/academy.html" target="_blank" rel="noopener noreferrer">RatanSec Academy</a> — Ethical Hacking Expert &amp; AI Red Team Lead with 10+ years in cybersecurity &amp; IT training (6+ years front-line). Specialised in delivering practical, industry-focused training on Ethical Hacking, Network Security, Vulnerability Assessment, Penetration Testing, and Cyber Threat Intelligence.</p>
         <p>Successfully trained <strong>500+ students and professionals</strong> across academic and corporate environments. Consistently rated as a top trainer for practical, real-world approach.</p>
       </div>
       <div class="about-card">
-        <i class="fa fa-location-dot about-icon"></i>
+        <i class="fa fa-location-dot about-icon" aria-hidden="true"></i>
         <h3>Personal Details</h3>
         <div class="detail-list">
-          <div class="detail-item"><i class="fa fa-envelope"></i><span>patelratan460@gmail.com</span></div>
-          <div class="detail-item"><i class="fa fa-phone"></i><span>+91-8700914564 / 9650053559</span></div>
-          <div class="detail-item"><i class="fa fa-map-marker-alt"></i><span>South Extension, New Delhi</span></div>
-          <div class="detail-item"><i class="fa fa-passport"></i><span>Indian Passport (Valid 2029)</span></div>
-          <div class="detail-item"><i class="fa fa-language"></i><span>Hindi &amp; English</span></div>
-          <div class="detail-item"><i class="fa fa-handshake"></i><span>UN Volunteer Member</span></div>
+          <div class="detail-item"><i class="fa fa-envelope" aria-hidden="true"></i><a href="mailto:patelratan460@gmail.com">patelratan460@gmail.com</a></div>
+          <div class="detail-item"><i class="fa fa-phone" aria-hidden="true"></i><a href="tel:+918700914564">+91-8700914564</a></div>
+          <div class="detail-item"><i class="fa fa-map-marker-alt" aria-hidden="true"></i><span>South Extension, New Delhi</span></div>
+          <div class="detail-item"><i class="fa fa-passport" aria-hidden="true"></i><span>Indian Passport (Valid 2029)</span></div>
+          <div class="detail-item"><i class="fa fa-language" aria-hidden="true"></i><span>Hindi &amp; English</span></div>
+          <div class="detail-item"><i class="fa fa-handshake" aria-hidden="true"></i><span>UN Volunteer Member</span></div>
         </div>
       </div>
       <div class="about-card">
-        <i class="fa fa-trophy about-icon"></i>
+        <i class="fa fa-trophy about-icon" aria-hidden="true"></i>
         <h3>Key Highlights</h3>
         <ul class="highlight-list">
-          <li><i class="fa fa-check-circle"></i> Trained 500+ students &amp; professionals</li>
-          <li><i class="fa fa-check-circle"></i> Designed industry-standard CEH curriculum</li>
-          <li><i class="fa fa-check-circle"></i> Delivered corporate security workshops</li>
-          <li><i class="fa fa-check-circle"></i> Built CTF challenges &amp; Red Team exercises</li>
-          <li><i class="fa fa-check-circle"></i> Top trainer feedback scores</li>
-          <li><i class="fa fa-check-circle"></i> Available for immediate joining</li>
+          <li><i class="fa fa-check-circle" aria-hidden="true"></i> Trained 500+ students &amp; professionals</li>
+          <li><i class="fa fa-check-circle" aria-hidden="true"></i> Designed industry-standard CEH curriculum</li>
+          <li><i class="fa fa-check-circle" aria-hidden="true"></i> Delivered corporate security workshops</li>
+          <li><i class="fa fa-check-circle" aria-hidden="true"></i> Built CTF challenges &amp; Red Team exercises</li>
+          <li><i class="fa fa-check-circle" aria-hidden="true"></i> Top trainer feedback scores</li>
+          <li><i class="fa fa-check-circle" aria-hidden="true"></i> Available for immediate joining</li>
         </ul>
-        <p style="margin-top:14px"><a href="https://swastik-equator.vercel.app/" target="_blank" rel="noopener noreferrer" class="edu-badge gold-badge">🌐 Swastik Equator (Firm) ↗</a> <a href="https://ratan-patel.github.io/academy.html" target="_blank" rel="noopener noreferrer" class="edu-badge blue-badge">🏛️ RatanSec Academy ↗</a> <a href="https://ratan-patel.github.io/training.html" target="_blank" rel="noopener noreferrer" class="edu-badge green-badge">🎓 Live Training / Demo ↗</a></p>
+        <div class="about-badges">
+          <a href="https://swastik-equator.vercel.app/" target="_blank" rel="noopener noreferrer" class="edu-badge gold-badge">🌐 Swastik Equator (Firm) ↗</a>
+          <a href="https://ratan-patel.github.io/academy.html" target="_blank" rel="noopener noreferrer" class="edu-badge blue-badge">🏛️ RatanSec Academy ↗</a>
+          <a href="https://ratan-patel.github.io/training.html" target="_blank" rel="noopener noreferrer" class="edu-badge green-badge">🎓 Live Training / Demo ↗</a>
+        </div>
       </div>
     </div>
   </div>
@@ -175,48 +189,66 @@
     </div>
     <div class="skills-grid">
       <div class="skill-card">
-        <div class="skill-icon"><i class="fa fa-bug"></i></div>
-        <h4>Ethical Hacking</h4>
-        <div class="skill-bar"><div class="skill-fill" style="width:95%">95%</div></div>
+        <div class="skill-icon"><i class="fa fa-bug" aria-hidden="true"></i></div>
+        <div class="skill-header">
+          <h3 class="skill-name">Ethical Hacking</h3>
+          <span class="skill-pct">95%</span>
+        </div>
+        <div class="skill-bar" role="progressbar" aria-label="Ethical Hacking proficiency" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"><div class="skill-fill" data-width="95"></div></div>
       </div>
       <div class="skill-card">
-        <div class="skill-icon"><i class="fa fa-shield-virus"></i></div>
-        <h4>Penetration Testing</h4>
-        <div class="skill-bar"><div class="skill-fill" style="width:92%">92%</div></div>
+        <div class="skill-icon"><i class="fa fa-shield-virus" aria-hidden="true"></i></div>
+        <div class="skill-header">
+          <h3 class="skill-name">Penetration Testing</h3>
+          <span class="skill-pct">92%</span>
+        </div>
+        <div class="skill-bar" role="progressbar" aria-label="Penetration Testing proficiency" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"><div class="skill-fill" data-width="92"></div></div>
       </div>
       <div class="skill-card">
-        <div class="skill-icon"><i class="fa fa-network-wired"></i></div>
-        <h4>Network Security</h4>
-        <div class="skill-bar"><div class="skill-fill" style="width:90%">90%</div></div>
+        <div class="skill-icon"><i class="fa fa-network-wired" aria-hidden="true"></i></div>
+        <div class="skill-header">
+          <h3 class="skill-name">Network Security</h3>
+          <span class="skill-pct">90%</span>
+        </div>
+        <div class="skill-bar" role="progressbar" aria-label="Network Security proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"><div class="skill-fill" data-width="90"></div></div>
       </div>
       <div class="skill-card">
-        <div class="skill-icon"><i class="fa fa-globe"></i></div>
-        <h4>Web App Security (OWASP)</h4>
-        <div class="skill-bar"><div class="skill-fill" style="width:88%">88%</div></div>
+        <div class="skill-icon"><i class="fa fa-globe" aria-hidden="true"></i></div>
+        <div class="skill-header">
+          <h3 class="skill-name">Web App Security (OWASP)</h3>
+          <span class="skill-pct">88%</span>
+        </div>
+        <div class="skill-bar" role="progressbar" aria-label="Web App Security (OWASP) proficiency" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"><div class="skill-fill" data-width="88"></div></div>
       </div>
       <div class="skill-card">
-        <div class="skill-icon"><i class="fa fa-fire"></i></div>
-        <h4>Incident Response</h4>
-        <div class="skill-bar"><div class="skill-fill" style="width:85%">85%</div></div>
+        <div class="skill-icon"><i class="fa fa-fire" aria-hidden="true"></i></div>
+        <div class="skill-header">
+          <h3 class="skill-name">Incident Response</h3>
+          <span class="skill-pct">85%</span>
+        </div>
+        <div class="skill-bar" role="progressbar" aria-label="Incident Response proficiency" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"><div class="skill-fill" data-width="85"></div></div>
       </div>
       <div class="skill-card">
-        <div class="skill-icon"><i class="fa fa-flag"></i></div>
-        <h4>CTF &amp; Red Team</h4>
-        <div class="skill-bar"><div class="skill-fill" style="width:90%">90%</div></div>
+        <div class="skill-icon"><i class="fa fa-flag" aria-hidden="true"></i></div>
+        <div class="skill-header">
+          <h3 class="skill-name">CTF &amp; Red Team</h3>
+          <span class="skill-pct">90%</span>
+        </div>
+        <div class="skill-bar" role="progressbar" aria-label="CTF and Red Team proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"><div class="skill-fill" data-width="90"></div></div>
       </div>
     </div>
     <div class="tools-section">
       <h3 class="tools-title">Tools &amp; Platforms</h3>
       <div class="tools-grid">
-        <div class="tool-badge"><i class="fa fa-terminal"></i> Kali Linux</div>
-        <div class="tool-badge"><i class="fa fa-skull-crossbones"></i> Metasploit</div>
-        <div class="tool-badge"><i class="fa fa-spider"></i> Burp Suite</div>
-        <div class="tool-badge"><i class="fa fa-magnifying-glass"></i> Nmap</div>
-        <div class="tool-badge"><i class="fa fa-wifi"></i> Wireshark</div>
-        <div class="tool-badge"><i class="fa fa-database"></i> SQLmap</div>
-        <div class="tool-badge"><i class="fa fa-eye"></i> Nessus</div>
-        <div class="tool-badge"><i class="fa fa-crow"></i> Aircrack-ng</div>
-        <div class="tool-badge"><i class="fa fa-penguin"></i> Parrot OS</div>
+        <div class="tool-badge"><i class="fa fa-terminal" aria-hidden="true"></i> Kali Linux</div>
+        <div class="tool-badge"><i class="fa fa-skull-crossbones" aria-hidden="true"></i> Metasploit</div>
+        <div class="tool-badge"><i class="fa fa-spider" aria-hidden="true"></i> Burp Suite</div>
+        <div class="tool-badge"><i class="fa fa-magnifying-glass" aria-hidden="true"></i> Nmap</div>
+        <div class="tool-badge"><i class="fa fa-wifi" aria-hidden="true"></i> Wireshark</div>
+        <div class="tool-badge"><i class="fa fa-database" aria-hidden="true"></i> SQLmap</div>
+        <div class="tool-badge"><i class="fa fa-eye" aria-hidden="true"></i> Nessus</div>
+        <div class="tool-badge"><i class="fa fa-crow" aria-hidden="true"></i> Aircrack-ng</div>
+        <div class="tool-badge"><i class="fa fa-penguin" aria-hidden="true"></i> Parrot OS</div>
       </div>
     </div>
   </div>
@@ -232,7 +264,7 @@
     <div class="edu-grid">
       <div class="edu-card">
         <div class="edu-year">v2.9.1</div>
-        <div class="edu-icon"><i class="fa fa-bolt"></i></div>
+        <div class="edu-icon"><i class="fa fa-bolt" aria-hidden="true"></i></div>
         <h3>Operation Vajra</h3>
         <p class="edu-inst">Termux &amp; Linux AI Agent</p>
         <p class="edu-detail">Zero-dependency Python agent with 48 tools (Dark Web OSINT), 5 playbooks, --bundle ZIP &amp; SARIF/HTML reports.</p>
@@ -240,7 +272,7 @@
       </div>
       <div class="edu-card">
         <div class="edu-year">v2.5.1 · 139 Tools</div>
-        <div class="edu-icon"><i class="fa fa-user-secret"></i></div>
+        <div class="edu-icon"><i class="fa fa-user-secret" aria-hidden="true"></i></div>
         <h3>RatanSec Super Agent</h3>
         <p class="edu-inst">Self-Hosted AI + Android APK</p>
         <p class="edu-detail">RoE-enforced Kali agent with /api/capabilities, HTML/SARIF exports, mobile PWA console &amp; Built-In Free AI Android v2.5.1 APK.</p>
@@ -248,7 +280,7 @@
       </div>
       <div class="edu-card">
         <div class="edu-year">v2.6.1 + Lab v2.1.0</div>
-        <div class="edu-icon"><i class="fa fa-terminal"></i></div>
+        <div class="edu-icon"><i class="fa fa-terminal" aria-hidden="true"></i></div>
         <h3>RATAN Agent &amp; Red-Team Lab</h3>
         <p class="edu-inst">Terminal Agent + Offline Lab APKs</p>
         <p class="edu-detail">Phone terminal agent APK with secret scanner plus offline Security Lab APK (LLM01, CSP, JWT, CIDR &amp; WebCrypto).</p>
@@ -256,7 +288,7 @@
       </div>
       <div class="edu-card">
         <div class="edu-year">OS v1.4.1 + Suite ISO</div>
-        <div class="edu-icon"><i class="fa fa-compact-disc"></i></div>
+        <div class="edu-icon"><i class="fa fa-compact-disc" aria-hidden="true"></i></div>
         <h3>Ratan OS &amp; All-In-One ISO</h3>
         <p class="edu-inst">Debian ISOs + 21 MB Suite ISO</p>
         <p class="edu-detail">Bootable live ISOs plus mountable All-In-One Suite ISO containing all 5 fresh APKs, offline Lab &amp; OS tools.</p>
@@ -275,12 +307,12 @@
     </div>
     <div class="timeline">
       <div class="timeline-item">
-        <div class="timeline-dot"></div>
+        <div class="timeline-dot" aria-hidden="true"></div>
         <div class="timeline-content">
           <div class="timeline-header">
             <div>
               <h3>Ethical Hacker</h3>
-              <p class="company"><i class="fa fa-building"></i> <a href="https://swastik-equator.vercel.app/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">Swastik Equator</a> · New Delhi (Remote Worldwide)</p>
+              <p class="company"><i class="fa fa-building" aria-hidden="true"></i> <a href="https://swastik-equator.vercel.app/" target="_blank" rel="noopener noreferrer" class="company-link">Swastik Equator</a> · New Delhi (Remote Worldwide)</p>
             </div>
             <span class="timeline-date">2024 – Present</span>
           </div>
@@ -293,12 +325,12 @@
         </div>
       </div>
       <div class="timeline-item">
-        <div class="timeline-dot"></div>
+        <div class="timeline-dot" aria-hidden="true"></div>
         <div class="timeline-content">
           <div class="timeline-header">
             <div>
               <h3>Ethical Hacking Trainer &amp; Security Consultant</h3>
-              <p class="company"><i class="fa fa-building"></i> Appin Technology · New Delhi</p>
+              <p class="company"><i class="fa fa-building" aria-hidden="true"></i> Appin Technology · New Delhi</p>
             </div>
             <span class="timeline-date">2020 – 2024</span>
           </div>
@@ -310,12 +342,12 @@
         </div>
       </div>
       <div class="timeline-item">
-        <div class="timeline-dot"></div>
+        <div class="timeline-dot" aria-hidden="true"></div>
         <div class="timeline-content">
           <div class="timeline-header">
             <div>
               <h3>Ethical Hacking Trainer</h3>
-              <p class="company"><i class="fa fa-building"></i> Cyber Huntez · Lucknow</p>
+              <p class="company"><i class="fa fa-building" aria-hidden="true"></i> Cyber Huntez · Lucknow</p>
             </div>
             <span class="timeline-date">2014 – 2020</span>
           </div>
@@ -339,7 +371,7 @@
     <div class="edu-grid">
       <div class="edu-card">
         <div class="edu-year">2024</div>
-        <div class="edu-icon"><i class="fa fa-certificate"></i></div>
+        <div class="edu-icon"><i class="fa fa-certificate" aria-hidden="true"></i></div>
         <h3>Certified Ethical Hacker (CEH)</h3>
         <p class="edu-inst">EC-Council</p>
         <p class="edu-detail">Cert No: ECC92840<br>Valid till: 24 July 2027</p>
@@ -347,7 +379,7 @@
       </div>
       <div class="edu-card">
         <div class="edu-year">2023</div>
-        <div class="edu-icon"><i class="fa fa-graduation-cap"></i></div>
+        <div class="edu-icon"><i class="fa fa-graduation-cap" aria-hidden="true"></i></div>
         <h3>Master of Science</h3>
         <p class="edu-inst">Western Governors University</p>
         <p class="edu-detail">Cybersecurity &amp; Information Assurance</p>
@@ -355,7 +387,7 @@
       </div>
       <div class="edu-card">
         <div class="edu-year">2013</div>
-        <div class="edu-icon"><i class="fa fa-scroll"></i></div>
+        <div class="edu-icon"><i class="fa fa-scroll" aria-hidden="true"></i></div>
         <h3>Post Graduate Diploma</h3>
         <p class="edu-inst">Board of Technical Education U.P. Lucknow</p>
         <p class="edu-detail">Mass Communication (Advertising &amp; Journalism)</p>
@@ -374,39 +406,39 @@
     </div>
     <div class="cert-grid">
       <div class="cert-card">
-        <div class="cert-placeholder cert-blue">
+        <div class="cert-placeholder cert-blue" aria-hidden="true">
           <i class="fa fa-passport"></i>
         </div>
         <div class="cert-info">
-          <h4>Indian Passport</h4>
+          <h3>Indian Passport</h3>
           <p>Republic of India<br>Valid till 2029</p>
         </div>
       </div>
       <div class="cert-card">
-        <div class="cert-placeholder cert-dark">
+        <div class="cert-placeholder cert-dark" aria-hidden="true">
           <i class="fa fa-certificate"></i>
           <span>CEH</span>
         </div>
         <div class="cert-info">
-          <h4>Certified Ethical Hacker</h4>
+          <h3>Certified Ethical Hacker</h3>
           <p>EC-Council<br>Cert No: ECC92840</p>
         </div>
       </div>
       <div class="cert-card">
-        <div class="cert-placeholder cert-gold">
+        <div class="cert-placeholder cert-gold" aria-hidden="true">
           <i class="fa fa-graduation-cap"></i>
         </div>
         <div class="cert-info">
-          <h4>Master's Degree</h4>
+          <h3>Master's Degree</h3>
           <p>Western Governors University<br>MS Cybersecurity 2023</p>
         </div>
       </div>
       <div class="cert-card">
-        <div class="cert-placeholder cert-green">
+        <div class="cert-placeholder cert-green" aria-hidden="true">
           <i class="fa fa-scroll"></i>
         </div>
         <div class="cert-info">
-          <h4>PG Marksheet</h4>
+          <h3>PG Marksheet</h3>
           <p>BTEUP Lucknow<br>First Division – 2013</p>
         </div>
       </div>
@@ -427,45 +459,50 @@
         <p>Available for <strong>Trainer</strong>, <strong>Security Consultant</strong>, or <strong>Corporate Workshop</strong> roles. Immediate joiner!</p>
         <div class="contact-items">
           <a href="mailto:patelratan460@gmail.com" class="contact-item">
-            <div class="contact-icon"><i class="fa fa-envelope"></i></div>
+            <div class="contact-icon"><i class="fa fa-envelope" aria-hidden="true"></i></div>
             <div><strong>Email</strong><br>patelratan460@gmail.com</div>
           </a>
           <a href="tel:+918700914564" class="contact-item">
-            <div class="contact-icon"><i class="fa fa-phone"></i></div>
+            <div class="contact-icon"><i class="fa fa-phone" aria-hidden="true"></i></div>
             <div><strong>Phone</strong><br>+91-8700914564</div>
           </a>
           <div class="contact-item">
-            <div class="contact-icon"><i class="fa fa-map-marker-alt"></i></div>
+            <div class="contact-icon"><i class="fa fa-map-marker-alt" aria-hidden="true"></i></div>
             <div><strong>Location</strong><br>South Extension, New Delhi</div>
           </div>
           <a href="https://www.linkedin.com/in/ratan-kumar-patel-032a43367/" target="_blank" rel="noopener noreferrer" class="contact-item">
-            <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+            <div class="contact-icon"><i class="fab fa-linkedin" aria-hidden="true"></i></div>
             <div><strong>LinkedIn</strong><br>ratan-kumar-patel</div>
           </a>
           <a href="https://github.com/Ratan-patel" target="_blank" rel="noopener noreferrer" class="contact-item">
-            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div class="contact-icon"><i class="fab fa-github" aria-hidden="true"></i></div>
             <div><strong>GitHub</strong><br>github.com/Ratan-patel</div>
           </a>
           <a href="https://ratan-patel.github.io/" target="_blank" rel="noopener noreferrer" class="contact-item">
-            <div class="contact-icon"><i class="fa fa-globe"></i></div>
+            <div class="contact-icon"><i class="fa fa-globe" aria-hidden="true"></i></div>
             <div><strong>Main Portfolio</strong><br>ratan-patel.github.io</div>
           </a>
         </div>
       </div>
       <div class="contact-form-box">
         <h3>Send Message</h3>
-        <form class="contact-form" onsubmit="sendMsg(event)">
-          <input type="text" placeholder="Your Name" required>
-          <input type="email" placeholder="Your Email" required>
-          <input type="text" placeholder="Subject">
-          <textarea placeholder="Your Message" rows="5" required></textarea>
-          <button type="submit" class="btn-primary full-width">Send Message <i class="fa fa-paper-plane"></i></button>
+        <form class="contact-form" id="contact-form">
+          <label for="contact-name" class="sr-only">Your Name</label>
+          <input id="contact-name" name="name" type="text" placeholder="Your Name" autocomplete="name" required>
+          <label for="contact-email" class="sr-only">Your Email</label>
+          <input id="contact-email" name="email" type="email" placeholder="Your Email" autocomplete="email" required>
+          <label for="contact-subject" class="sr-only">Subject</label>
+          <input id="contact-subject" name="subject" type="text" placeholder="Subject" autocomplete="off">
+          <label for="contact-message" class="sr-only">Your Message</label>
+          <textarea id="contact-message" name="message" placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit" class="btn-primary full-width">Send Message <i class="fa fa-paper-plane" aria-hidden="true"></i></button>
         </form>
-        <p class="form-note" id="form-msg"></p>
+        <p class="form-note" id="form-msg" role="status" aria-live="polite"></p>
       </div>
     </div>
   </div>
 </section>
+</main>
 
 <!-- FOOTER -->
 <footer class="footer">
@@ -474,63 +511,12 @@
       <div class="footer-logo">RKP<span class="dot">.</span></div>
       <p>Ratan Kumar Patel &copy; <span id="yr">2026</span> | Cyber Security Trainer &amp; Ethical Hacking Expert</p>
       <div class="footer-links">
-        <a href="https://www.linkedin.com/in/ratan-kumar-patel-032a43367/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-        <a href="https://github.com/Ratan-patel" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-        <a href="mailto:patelratan460@gmail.com" aria-label="Email"><i class="fa fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/ratan-kumar-patel-032a43367/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+        <a href="https://github.com/Ratan-patel" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+        <a href="mailto:patelratan460@gmail.com" aria-label="Email"><i class="fa fa-envelope" aria-hidden="true"></i></a>
       </div>
     </div>
   </div>
 </footer>
-
-<script>
-document.getElementById('yr').textContent = String(new Date().getFullYear());
-const navbar = document.getElementById('navbar');
-window.addEventListener('scroll', () => {
-  navbar.classList.toggle('scrolled', window.scrollY > 60);
-});
-
-const hamburger = document.getElementById('hamburger');
-const navLinks = document.querySelector('.nav-links');
-hamburger.addEventListener('click', () => {
-  const open = navLinks.classList.toggle('open');
-  hamburger.setAttribute('aria-expanded', String(open));
-});
-
-document.querySelectorAll('a[href^="#"]').forEach(a => {
-  a.addEventListener('click', e => {
-    const sel = a.getAttribute('href');
-    const target = sel ? document.querySelector(sel) : null;
-    if (target) {
-      e.preventDefault();
-      target.scrollIntoView({ behavior: 'smooth' });
-    }
-    navLinks.classList.remove('open');
-    hamburger.setAttribute('aria-expanded', 'false');
-  });
-});
-
-function sendMsg(e) {
-  e.preventDefault();
-  const form = e.target;
-  const inputs = form.querySelectorAll('input, textarea');
-  const name = inputs[0]?.value.trim() || '';
-  const email = inputs[1]?.value.trim() || '';
-  const subject = inputs[2]?.value.trim() || 'Training / Security Inquiry';
-  const body = inputs[3]?.value.trim() || '';
-  const note = document.getElementById('form-msg');
-  note.textContent = '✅ Opening mail client for patelratan460@gmail.com...';
-  const mailto = `mailto:patelratan460@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`From: ${name} (${email})\n\n${body}`)}`;
-  window.location.href = mailto;
-  form.reset();
-}
-
-const bars = document.querySelectorAll('.skill-fill');
-const obs = new IntersectionObserver(entries => {
-  entries.forEach(en => {
-    if(en.isIntersecting) en.target.style.width = en.target.getAttribute('style').match(/width:([^%]+%)/)[1];
-  });
-},{threshold:0.3});
-bars.forEach(b => { const w = b.style.width; b.style.width='0'; obs.observe(b); setTimeout(()=>b.style.width=w,200); });
-</script>
 </body>
 </html>
